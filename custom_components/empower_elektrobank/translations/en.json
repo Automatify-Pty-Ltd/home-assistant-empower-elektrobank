@@ -1,0 +1,47 @@
+{
+  "title": "Empower ElektroBank",
+  "config": {
+    "step": {
+      "user": {
+        "title": "Connect to ElektroBank",
+        "description": "Connect to the local read-only ElektroBank web interface.",
+        "data": {
+          "host": "Host or IP address",
+          "username": "Username",
+          "password": "Password"
+        }
+      },
+      "reconfigure": {
+        "title": "Edit local connection",
+        "description": "Change the ElektroBank IP address or local credentials. Select automatic discovery to scan only the current private /24 network. Leave the username or password blank to keep the current value. Existing entity IDs are preserved.",
+        "data": {
+          "host": "Host or IP address",
+          "username": "New username (optional)",
+          "password": "New password (optional)",
+          "auto_discover": "Find automatically on the local network"
+        }
+      }
+    },
+    "abort": {
+      "already_configured": "This ElektroBank is already configured",
+      "reconfigure_successful": "ElektroBank connection updated to {host}"
+    },
+    "error": {
+      "cannot_connect": "Unable to connect to the ElektroBank",
+      "invalid_auth": "Invalid username or password",
+      "discovery_unsupported": "Automatic discovery requires the current host to be a private IPv4 address",
+      "discovery_not_found": "No ElektroBank was found in the current /24 network",
+      "discovery_multiple": "More than one ElektroBank was found; enter the required address manually"
+    }
+  },
+  "entity": {
+    "sensor": {
+      "battery_soc": { "name": "Battery state of charge" },
+      "house_power": { "name": "House power" },
+      "solar_power": { "name": "Solar power" },
+      "battery_power": { "name": "Battery power" },
+      "grid_power": { "name": "Grid power" },
+      "battery_mode": { "name": "Battery mode" }
+    }
+  }
+}

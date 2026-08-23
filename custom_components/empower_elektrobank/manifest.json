@@ -1,0 +1,12 @@
+{
+  "domain": "empower_elektrobank",
+  "name": "Empower ElektroBank",
+  "codeowners": ["@levovs"],
+  "config_flow": true,
+  "documentation": "https://github.com/Automatify-Pty-Ltd/home-assistant-empower-elektrobank",
+  "integration_type": "device",
+  "iot_class": "local_polling",
+  "issue_tracker": "https://github.com/Automatify-Pty-Ltd/home-assistant-empower-elektrobank/issues",
+  "requirements": [],
+  "version": "0.1.0"
+}

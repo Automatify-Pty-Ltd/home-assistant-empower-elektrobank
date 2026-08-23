@@ -1,0 +1,47 @@
+{
+  "title": "Empower ElektroBank",
+  "config": {
+    "step": {
+      "user": {
+        "title": "Подключение ElektroBank",
+        "description": "Подключение к локальному интерфейсу ElektroBank только для чтения.",
+        "data": {
+          "host": "IP-адрес или имя хоста",
+          "username": "Имя пользователя",
+          "password": "Пароль"
+        }
+      },
+      "reconfigure": {
+        "title": "Изменить локальное подключение",
+        "description": "Измените IP-адрес ElektroBank или локальные учётные данные. Автопоиск проверяет только текущую приватную сеть /24. Оставьте имя пользователя или пароль пустыми, чтобы сохранить текущие значения. Существующие entity ID не изменятся.",
+        "data": {
+          "host": "IP-адрес или имя хоста",
+          "username": "Новое имя пользователя (необязательно)",
+          "password": "Новый пароль (необязательно)",
+          "auto_discover": "Найти автоматически в локальной сети"
+        }
+      }
+    },
+    "abort": {
+      "already_configured": "Эта ElektroBank уже настроена",
+      "reconfigure_successful": "Подключение ElektroBank обновлено: {host}"
+    },
+    "error": {
+      "cannot_connect": "Не удалось подключиться к ElektroBank",
+      "invalid_auth": "Неверное имя пользователя или пароль",
+      "discovery_unsupported": "Для автопоиска текущий адрес должен быть приватным IPv4-адресом",
+      "discovery_not_found": "В текущей сети /24 устройство ElektroBank не найдено",
+      "discovery_multiple": "Найдено несколько устройств ElektroBank; укажите нужный адрес вручную"
+    }
+  },
+  "entity": {
+    "sensor": {
+      "battery_soc": { "name": "Заряд батареи" },
+      "house_power": { "name": "Потребление дома" },
+      "solar_power": { "name": "Мощность солнечных панелей" },
+      "battery_power": { "name": "Мощность батареи" },
+      "grid_power": { "name": "Мощность сети" },
+      "battery_mode": { "name": "Режим батареи" }
+    }
+  }
+}

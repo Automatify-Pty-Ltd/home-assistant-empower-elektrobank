@@ -132,7 +132,6 @@ class ElektrobankConfigFlow(config_entries.ConfigFlow, domain=DOMAIN):
                             CONF_USERNAME: username,
                             CONF_PASSWORD: password,
                         },
-                        description_placeholders={"host": host},
                     )
 
         current = user_input or entry.data

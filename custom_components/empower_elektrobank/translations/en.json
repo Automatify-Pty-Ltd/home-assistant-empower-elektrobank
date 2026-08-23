@@ -24,7 +24,7 @@
     },
     "abort": {
       "already_configured": "This ElektroBank is already configured",
-      "reconfigure_successful": "ElektroBank connection updated to {host}"
+      "reconfigure_successful": "ElektroBank connection updated"
     },
     "error": {
       "cannot_connect": "Unable to connect to the ElektroBank",

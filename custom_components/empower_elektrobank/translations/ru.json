@@ -24,7 +24,7 @@
     },
     "abort": {
       "already_configured": "Эта ElektroBank уже настроена",
-      "reconfigure_successful": "Подключение ElektroBank обновлено: {host}"
+      "reconfigure_successful": "Подключение ElektroBank обновлено"
     },
     "error": {
       "cannot_connect": "Не удалось подключиться к ElektroBank",
